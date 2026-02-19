@@ -7,3 +7,5 @@
 #   ["Action", "Comedy", "Drama", "Horror"].each do |genre_name|
 #     MovieGenre.find_or_create_by!(name: genre_name)
 #   end
+Article.create!(title: "Test 1", content: "This will be a reaaaaaaally loooooong phrase withooooooout any sense o/. Let`s test!")
+Article.create!(title: "Test 2", content: "This will be a reaaaaaaally second loooooong phrase withooooooout any sense o/. Let`s test 2!")
